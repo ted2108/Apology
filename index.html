@@ -1,0 +1,84 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff0f5">
+  <meta name="description" content="A little apology made with love.">
+  <title>A Little Note for You ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&family=Patrick+Hand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true" id="ambient"></div>
+
+  <main>
+    <section class="screen screen-one active" id="screenOne" aria-labelledby="questionTitle">
+      <div class="intro-card">
+        <div class="eyebrow"><span>♡</span> a tiny note from me <span>♡</span></div>
+        <div class="panda panda-intro" aria-label="A cute panda holding a pink heart" role="img">
+          <svg viewBox="0 0 240 240" aria-hidden="true">
+            <ellipse class="ear" cx="66" cy="57" rx="30" ry="32"/><ellipse class="ear" cx="174" cy="57" rx="30" ry="32"/>
+            <ellipse class="ear-inner" cx="66" cy="57" rx="15" ry="17"/><ellipse class="ear-inner" cx="174" cy="57" rx="15" ry="17"/>
+            <ellipse class="body" cx="120" cy="166" rx="64" ry="60"/><ellipse class="face" cx="120" cy="103" rx="78" ry="70"/>
+            <ellipse class="patch" cx="88" cy="101" rx="17" ry="24" transform="rotate(28 88 101)"/><ellipse class="patch" cx="152" cy="101" rx="17" ry="24" transform="rotate(-28 152 101)"/>
+            <circle class="eye" cx="91" cy="101" r="5"/><circle class="eye" cx="149" cy="101" r="5"/>
+            <ellipse class="nose" cx="120" cy="119" rx="9" ry="7"/><path class="mouth" d="M120 126q-2 12-12 10m12-10q2 12 12 10"/>
+            <ellipse class="arm" cx="78" cy="161" rx="20" ry="30" transform="rotate(-34 78 161)"/><ellipse class="arm" cx="162" cy="161" rx="20" ry="30" transform="rotate(34 162 161)"/>
+            <path class="heart" d="M120 184s-33-20-33-41c0-17 23-23 33-6 10-17 33-11 33 6 0 21-33 41-33 41z"/>
+            <path class="shine" d="M100 150q4-6 10-4"/>
+          </svg>
+          <span class="panda-sparkle sparkle-a">✦</span><span class="panda-sparkle sparkle-b">✧</span>
+        </div>
+        <h1 id="questionTitle">Hey, my barfi baby... <span class="title-heart">🥺</span></h1>
+        <p class="question">Do you forgive me? <span>❤️</span></p>
+        <p class="teaser" id="teaser" aria-live="polite">I made you a little something ♡</p>
+        <div class="actions">
+          <button class="yes-button" id="yesButton" type="button">YES <span>❤️</span></button>
+          <button class="no-button" id="noButton" type="button">NO <span>🙈</span></button>
+        </div>
+        <p class="tiny-note">(the little panda is rooting for us)</p>
+      </div>
+      <div class="scroll-hint" aria-hidden="true">made with a little extra love and apology<span>↓</span></div>
+    </section>
+
+    <section class="screen screen-two" id="screenTwo" aria-labelledby="memoryTitle" inert>
+      <div class="memory-page">
+        <header class="memory-header"><span class="eyebrow"><span>♡</span> just us <span>♡</span></span><h2 id="memoryTitle">Our Little Memory Lane <span>❤️</span></h2><p>A little scrapbook of my favourite kind of magic: <em>us</em>.</p></header>
+        <div class="scrapbook" aria-label="Eight photo memories">
+          <figure class="polaroid photo-one"><div class="photo-frame"><img src="images/memory1.jpg" alt="Memory one" loading="lazy"><span class="photo-fallback">our first little adventure <b>♡</b></span></div><figcaption>our first little adventure</figcaption></figure>
+          <figure class="polaroid photo-two"><div class="photo-frame"><img src="images/memory2.jpg" alt="Memory two" loading="lazy"><span class="photo-fallback">your favourite smile <b>♡</b></span></div><figcaption>your favourite smile</figcaption></figure>
+          <figure class="polaroid photo-three"><div class="photo-frame"><img src="images/memory3.jpg" alt="Memory three" loading="lazy"><span class="photo-fallback">a day I keep close <b>♡</b></span></div><figcaption>a day I keep close</figcaption></figure>
+          <figure class="polaroid photo-four"><div class="photo-frame"><img src="images/memory4.jpg" alt="Memory four" loading="lazy"><span class="photo-fallback">my favourite place <b>♡</b></span></div><figcaption>my favourite place</figcaption></figure>
+          <figure class="polaroid photo-five"><div class="photo-frame"><img src="images/memory5.jpg" alt="Memory five" loading="lazy"><span class="photo-fallback">just being silly <b>♡</b></span></div><figcaption>just being silly</figcaption></figure>
+          <figure class="polaroid photo-six"><div class="photo-frame"><img src="images/memory6.jpg" alt="Memory six" loading="lazy"><span class="photo-fallback">a tiny perfect moment <b>♡</b></span></div><figcaption>a tiny perfect moment</figcaption></figure>
+          <figure class="polaroid photo-seven"><div class="photo-frame"><img src="images/memory7.jpg" alt="Memory seven" loading="lazy"><span class="photo-fallback">my person, always <b>♡</b></span></div><figcaption>my person, always</figcaption></figure>
+          <figure class="polaroid photo-eight"><div class="photo-frame"><img src="images/memory8.jpg" alt="Memory eight" loading="lazy"><span class="photo-fallback">one more for the album <b>♡</b></span></div><figcaption>one more for the album</figcaption></figure>
+        </div>
+        <article class="letter-card">
+          <div class="letter-top"><div class="panda panda-letter" aria-label="A little panda holding a heart" role="img"><svg viewBox="0 0 240 240" aria-hidden="true"><ellipse class="ear" cx="66" cy="57" rx="30" ry="32"/><ellipse class="ear" cx="174" cy="57" rx="30" ry="32"/><ellipse class="ear-inner" cx="66" cy="57" rx="15" ry="17"/><ellipse class="ear-inner" cx="174" cy="57" rx="15" ry="17"/><ellipse class="body" cx="120" cy="166" rx="64" ry="60"/><ellipse class="face" cx="120" cy="103" rx="78" ry="70"/><ellipse class="patch" cx="88" cy="101" rx="17" ry="24" transform="rotate(28 88 101)"/><ellipse class="patch" cx="152" cy="101" rx="17" ry="24" transform="rotate(-28 152 101)"/><circle class="eye" cx="91" cy="101" r="5"/><circle class="eye" cx="149" cy="101" r="5"/><ellipse class="nose" cx="120" cy="119" rx="9" ry="7"/><path class="mouth" d="M120 126q-2 12-12 10m12-10q2 12 12 10"/><ellipse class="arm" cx="78" cy="161" rx="20" ry="30" transform="rotate(-34 78 161)"/><ellipse class="arm" cx="162" cy="161" rx="20" ry="30" transform="rotate(34 162 161)"/><path class="heart" d="M120 184s-33-20-33-41c0-17 23-23 33-6 10-17 33-11 33 6 0 21-33 41-33 41z"/></svg></div><span class="letter-label">a note from your favourite idiot</span></div>
+          <!-- Personalize this letter in index.html whenever you like. -->
+          <div class="letter-copy">
+            <p>Hey, my lovely barfi...</p>
+            <p>I know I haven't been perfect, and I know I have hurt you.</p>
+            <p>I just want you to know that you mean so much to me.</p>
+            <p>I'm genuinely sorry for the moments when I made you feel anything less than loved, appreciated, and special.</p>
+            <p>I don't expect everything to magically become okay just because I made this little website.</p>
+            <p>I just wanted to put a smile on your face and remind you how much you mean to me.</p>
+            <p>Every little memory we've made together means something to me.</p>
+            <p>I love your smile, your laugh, your little habits, and all the little things that make you YOU.</p>
+            <p>I'm sorry, my lovely barfi. ❤️</p>
+            <p class="signoff">Love, Your favourite idiot aloo 🐼</p>
+          </div>
+        </article>
+        <footer class="memory-footer">Made with all my love, just for you. <span>❤️</span></footer>
+      </div>
+    </section>
+  </main>
+  <div class="heart-burst" id="heartBurst" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
+
